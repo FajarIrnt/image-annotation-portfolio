@@ -57,11 +57,11 @@ Before export I checked each image again:
 
 ### Annotation Examples
 
-![Annotated Image 1](images/annotated-image-01.png)
+![Annotated Image 1](screenshots/roboflow_annotation_example_1.png)
 
-![Annotated Image 2](images/annotated-image-02.png)
+![Annotated Image 2](screenshots/roboflow_annotation_example_2.png)
 
-![Annotated Image 3](images/annotated-image-03.png)
+![Annotated Image 3](screenshots/roboflow_annotation_example_3.png)
 
 ## Limitations
 
@@ -74,6 +74,6 @@ Before export I checked each image again:
 - Roboflow
 - GitHub
 
-## Author
+## Contact
 
-Fajar Irianto
+Fajar Irianto — GitHub: https://github.com/FajarIrnt | LinkedIn: https://www.linkedin.com/in/fajar-irianto-1a790a349
