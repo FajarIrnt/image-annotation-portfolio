@@ -1,106 +1,79 @@
-
 # Image Annotation Portfolio — Everyday Objects
 
-## Project Overview
+I annotated 20 images of everyday objects in Roboflow and assigned each object to one of 9 classes.
 
-A personal portfolio project demonstrating manual image annotation using Roboflow. The project focuses on drawing bounding boxes around everyday objects and assigning appropriate class labels for object detection.
+## Problem / Task
 
-## Dataset
+Object detection models learn from labeled examples. The task was to draw a bounding box around each visible target object and give it the correct class name, the same way for every image.
 
-- 20 images
-- 9 object classes
-- Manual bounding box annotation
-- Object class labeling
-
-## Object Classes
-
-- `book`
-- `bottle`
-- `cup`
-- `glasses`
-- `laptop`
-- `pencil`
-- `phone`
-- `spoon`
-- `watch`
-
-## Workflow
+## Method
 
 1. Collected images for annotation practice.
-2. Uploaded images to Roboflow.
+2. Uploaded the images to Roboflow.
 3. Drew bounding boxes around visible target objects.
-4. Assigned class labels consistently.
-5. Reviewed annotations for accuracy.
+4. Assigned class labels to annotated objects.
+5. Reviewed the annotations for consistency before export.
 
-## Quality Check
+### Label Guide
 
-- Checked bounding box placement.
-- Checked class label consistency.
-- Avoided guessing unclear or heavily occluded objects.
+The 9 classes in this dataset:
 
+| Class | Label this | Do not label |
+|---|---|---|
+| `book` | A book, open or closed | Loose paper, a box shaped like a book |
+| `bottle` | A bottle with a neck and cap or opening | A cup or glass |
+| `cup` | A cup or mug used for drinking | A bottle |
+| `glasses` | Eyeglasses or sunglasses | A single lens or a glasses case |
+| `laptop` | A laptop, open or closed | A desktop monitor or a tablet |
+| `pencil` | A pencil | A pen or a marker |
+| `phone` | A mobile phone | A tablet or a laptop screen |
+| `spoon` | A spoon | A fork or a knife |
+| `watch` | A wristwatch | A wall clock |
 
-## Examples
+### Bounding Box Rules
 
-### Sample 1
+- Draw the box tight to the visible edges of the object. Leave as little empty space inside the box as possible.
+- Give each object its own box. Two objects of the same class get two boxes, not one box around both.
+- If an object is partly hidden, box only the part that is visible.
+- If an object is cut off by the image edge, end the box at the image edge.
+- Do not box reflections, shadows, or pictures of objects printed on other items.
+- Use the same class name spelling in every image.
 
-**Bounding Box Annotation**
+### QA Check Before Export
 
-![Sample 1 Bounding Box](screenshots/roboflow_annotation_example_1.png)
+Before export I checked each image again:
 
-**Object Classes**
+- Every visible target object has a box.
+- No box is missing a class label.
+- Boxes sit tight to the object edges, with no large empty margin.
+- Class names match the Label Guide above, with no duplicate or misspelled names.
+- Overlapping objects each have their own box.
 
-![Sample 1 Classes](screenshots/roboflow_classes_examples_1.png)
+## Results
 
-### Sample 2
+- 20 images annotated.
+- 9 object classes used: `book`, `bottle`, `cup`, `glasses`, `laptop`, `pencil`, `phone`, `spoon`, `watch`.
+- Annotations checked for consistent class names and box placement before export.
 
-**Bounding Box Annotation**
+### Annotation Examples
 
-![Sample 2 Bounding Box](screenshots/roboflow_annotation_example_2.png)
+![Annotated Image 1](images/annotated-image-01.png)
 
-**Object Classes**
+![Annotated Image 2](images/annotated-image-02.png)
 
-![Sample 2 Classes](screenshots/roboflow_classes_examples_2.png)
+![Annotated Image 3](images/annotated-image-03.png)
 
-### Sample 3
+## Limitations
 
-**Bounding Box Annotation**
-
-![Sample 3 Bounding Box](screenshots/roboflow_annotation_example_3.png)
-
-**Object Classes**
-
-![Sample 3 Classes](screenshots/roboflow_classes_examples_3.png)
-
-### Sample 4
-
-**Bounding Box Annotation**
-
-![Sample 4 Bounding Box](screenshots/roboflow_annotation_example_4.png)
-
-**Object Classes**
-
-![Sample 4 Classes](screenshots/roboflow_classes_examples_4.png)
-
-### Sample 5
-
-**Bounding Box Annotation**
-
-![Sample 5 Bounding Box](screenshots/roboflow_annotation_example_5.png)
-
-**Object Classes**
-
-![Sample 5 Classes](screenshots/roboflow_classes_examples_5.png)
-
-### Dataset Overview
-
-![Roboflow Dataset Overview](screenshots/roboflow_dataset_overview.png)
-
+- This is a small practice dataset: 20 images. It shows how I draw boxes and check labels. It is not large enough to train a usable detection model.
+- The images cover 9 everyday object classes only. Objects outside those classes were not labeled.
+- I annotated and checked the data myself, so there was no second annotator to compare against.
 
 ## Tools
 
 - Roboflow
-- Pexels
+- GitHub
 
-## Project Scope
+## Author
 
-This is a personal learning portfolio focused on image annotation and quality checking. Model training and deployment are outside the scope of this project.
+Fajar Irianto
