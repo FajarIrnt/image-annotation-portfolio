@@ -41,38 +41,96 @@ The 9 classes in this dataset:
 
 ### QA Check Before Export
 
-Before export I checked each image again:
+Before exporting, I check each image again:
 
-- Every visible target object has a box.
-- No box is missing a class label.
-- Boxes sit tight to the object edges, with no large empty margin.
-- Class names match the Label Guide above, with no duplicate or misspelled names.
-- Overlapping objects each have their own box.
+1. Every visible target object has a box.
+2. No box is missing a label, and no label is applied to the wrong object.
+3. Boxes are tight to the visible edges, with no large empty margin.
+4. Class names match the label guide spelling.
+5. Partly hidden and edge-cut objects follow the box rules above.
 
 ## Results
 
-- 20 images annotated.
-- 9 object classes used: `book`, `bottle`, `cup`, `glasses`, `laptop`, `pencil`, `phone`, `spoon`, `watch`.
-- Annotations checked for consistent class names and box placement before export.
+The dataset contains 20 annotated images across 9 classes: book, bottle, cup, glasses, laptop, pencil, phone, spoon, and watch.
 
-### Annotation Examples
+### What this work shows
 
-![Annotated Image 1](screenshots/roboflow_annotation_example_1.png)
+- Label guide for 9 classes, each with a "label this / do not label" rule, so borderline objects get the same decision in every image.
+- One tight box per object, drawn to the visible edges. Partly hidden objects are boxed on the visible part only; objects cut off by the image edge end at the edge.
+- QA check before export: every visible target object has a box, no box is missing a label, and class name spelling is checked against the label guide.
 
-![Annotated Image 2](screenshots/roboflow_annotation_example_2.png)
+### Gallery
 
-![Annotated Image 3](screenshots/roboflow_annotation_example_3.png)
+All 11 screenshots from the `screenshots/` folder, grouped below.
+
+<details open>
+<summary>Annotation Examples (5 images)</summary>
+
+![Annotation example 1](screenshots/roboflow_annotation_example_1.png)
+
+Book, laptop, and phone boxed in Roboflow.
+
+![Annotation example 2](screenshots/roboflow_annotation_example_2.png)
+
+Annotation example 2 in Roboflow, one box per object.
+
+![Annotation example 3](screenshots/roboflow_annotation_example_3.png)
+
+Cup and glasses boxed in Roboflow.
+
+![Annotation example 4](screenshots/roboflow_annotation_example_4.png)
+
+Cup and glasses, boxes tight to the visible edges.
+
+![Annotation example 5](screenshots/roboflow_annotation_example_5.png)
+
+Overlapping bottles and cups, each object boxed separately.
+
+</details>
+
+<details>
+<summary>Classes (5 images)</summary>
+
+![Classes example 1](screenshots/roboflow_classes_examples_1.png)
+
+Laptop, phone, and book with the Roboflow class panel open.
+
+![Classes example 2](screenshots/roboflow_classes_examples_2.png)
+
+Classes screenshot 2 from Roboflow.
+
+![Classes example 3](screenshots/roboflow_classes_examples_3.png)
+
+Classes screenshot 3 from Roboflow.
+
+![Classes example 4](screenshots/roboflow_classes_examples_4.png)
+
+Classes screenshot 4 from Roboflow.
+
+![Classes example 5](screenshots/roboflow_classes_examples_5.png)
+
+Classes screenshot 5 from Roboflow.
+
+</details>
+
+<details>
+<summary>Dataset Overview (1 image)</summary>
+
+![Dataset overview](screenshots/roboflow_dataset_overview.png)
+
+Roboflow Dataset Analytics for the 20-image dataset.
+
+</details>
 
 ## Limitations
 
-- This is a small practice dataset: 20 images. It shows how I draw boxes and check labels. It is not large enough to train a usable detection model.
-- The images cover 9 everyday object classes only. Objects outside those classes were not labeled.
-- I annotated and checked the data myself, so there was no second annotator to compare against.
+- This is a small practice dataset: 20 images. It shows how I draw boxes and check labels. It is not a production dataset and it is not large enough to train a model on its own.
+- The images come from a small set of scenes, so the classes do not cover many angles, lighting conditions, or backgrounds.
+- I annotated and checked the images myself. There was no second reviewer and no measured agreement or accuracy score.
 
 ## Tools
 
-- Roboflow
-- GitHub
+Roboflow.
 
 ## Contact
 
