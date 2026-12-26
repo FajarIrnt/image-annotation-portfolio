@@ -66,23 +66,23 @@ All 11 screenshots from the `screenshots/` folder, grouped below.
 <details open>
 <summary>Annotation Examples (5 images)</summary>
 
-![Annotation example 1](screenshots/roboflow_annotation_example_1.png)
+![Book, laptop, and phone boxed in Roboflow](screenshots/roboflow_annotation_example_1.png)
 
 Book, laptop, and phone boxed in Roboflow.
 
-![Annotation example 2](screenshots/roboflow_annotation_example_2.png)
+![Bottle boxed in Roboflow, one tight box around the water bottle](screenshots/roboflow_annotation_example_2.png)
 
 Bottle boxed in Roboflow, one tight box around the water bottle.
 
-![Annotation example 3](screenshots/roboflow_annotation_example_3.png)
+![Cup and glasses boxed in Roboflow](screenshots/roboflow_annotation_example_3.png)
 
 Cup and glasses boxed in Roboflow.
 
-![Annotation example 4](screenshots/roboflow_annotation_example_4.png)
+![Cup and glasses, boxes tight to the visible edges](screenshots/roboflow_annotation_example_4.png)
 
 Cup and glasses, boxes tight to the visible edges.
 
-![Annotation example 5](screenshots/roboflow_annotation_example_5.png)
+![Overlapping bottles and cups, each object boxed separately](screenshots/roboflow_annotation_example_5.png)
 
 Overlapping bottles and cups, each object boxed separately.
 
@@ -91,32 +91,32 @@ Overlapping bottles and cups, each object boxed separately.
 <details>
 <summary>Classes (5 images)</summary>
 
-![Classes example 1](screenshots/roboflow_classes_examples_1.png)
+![Laptop, phone, and book with the Roboflow class panel open](screenshots/roboflow_classes_examples_1.png)
 
 Laptop, phone, and book with the Roboflow class panel open.
 
-![Classes example 2](screenshots/roboflow_classes_examples_2.png)
+![Bottle class: a plastic water bottle with one tight bounding box](screenshots/roboflow_classes_examples_2.png)
 
 Bottle class: a plastic water bottle with one tight bounding box.
 
-![Classes example 3](screenshots/roboflow_classes_examples_3.png)
+![Book, laptop, and phone classes on a desk setup](screenshots/roboflow_classes_examples_3.png)
 
-Book, Laptop, and Phone classes on a desk setup.
+Book, laptop, and phone classes on a desk setup.
 
-![Classes example 4](screenshots/roboflow_classes_examples_4.png)
+![Cup and glasses classes on a cafe table](screenshots/roboflow_classes_examples_4.png)
 
-Cup and Glasses classes on a cafe table.
+Cup and glasses classes on a cafe table.
 
-![Classes example 5](screenshots/roboflow_classes_examples_5.png)
+![Bottle and cup classes: three water bottles behind white cups](screenshots/roboflow_classes_examples_5.png)
 
-Bottle and Cup classes: three water bottles behind white cups.
+Bottle and cup classes: three water bottles behind white cups.
 
 </details>
 
 <details>
 <summary>Dataset Overview (1 image)</summary>
 
-![Dataset overview](screenshots/roboflow_dataset_overview.png)
+![Roboflow Dataset Analytics for the 20-image dataset](screenshots/roboflow_dataset_overview.png)
 
 Roboflow Dataset Analytics for the 20-image dataset.
 
