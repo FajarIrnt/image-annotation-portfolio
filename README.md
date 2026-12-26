@@ -61,10 +61,10 @@ The dataset contains 20 annotated images across 9 classes: book, bottle, cup, gl
 
 ### Gallery
 
-All 11 screenshots from the `screenshots/` folder, grouped below.
+The 11 screenshots in the `screenshots/` folder show 4 scenes. Each scene is shown once in the first group. The same scenes in other Roboflow views are kept in the second group, and the dataset overview is last.
 
 <details open>
-<summary>Annotation Examples (5 images)</summary>
+<summary>Annotation examples, one per scene (4 images)</summary>
 
 ![Book, laptop, and phone boxed in Roboflow](screenshots/roboflow_annotation_example_1.png)
 
@@ -78,10 +78,6 @@ Bottle boxed in Roboflow, one tight box around the water bottle.
 
 Cup and glasses boxed in Roboflow.
 
-![Cup and glasses, boxes tight to the visible edges](screenshots/roboflow_annotation_example_4.png)
-
-Cup and glasses, boxes tight to the visible edges.
-
 ![Overlapping bottles and cups, each object boxed separately](screenshots/roboflow_annotation_example_5.png)
 
 Overlapping bottles and cups, each object boxed separately.
@@ -89,7 +85,13 @@ Overlapping bottles and cups, each object boxed separately.
 </details>
 
 <details>
-<summary>Classes (5 images)</summary>
+<summary>Same scenes in other Roboflow views (6 images)</summary>
+
+These show the same 4 scenes as above, in Roboflow's classes view or a second annotation view. They are kept here so the full screenshot set stays accessible.
+
+![Cup and glasses, boxes tight to the visible edges](screenshots/roboflow_annotation_example_4.png)
+
+Cup and glasses, boxes tight to the visible edges.
 
 ![Laptop, phone, and book with the Roboflow class panel open](screenshots/roboflow_classes_examples_1.png)
 
@@ -118,13 +120,14 @@ Bottle and cup classes: three water bottles behind white cups.
 
 ![Roboflow Dataset Analytics for the 20-image dataset](screenshots/roboflow_dataset_overview.png)
 
-Roboflow Dataset Analytics for the 20-image dataset.
+Roboflow Dataset Analytics for the 20-image dataset, generated Oct 15, 2026. The overview shows 44 annotations across the 9 classes (2.2 per image on average). The distribution is uneven: cup has 19 annotations, bottle 11, and book 5, so a few classes carry most of the boxes. That is a limit of this small practice set, not a balanced training dataset.
 
 </details>
 
 ## Limitations
 
 - This is a small practice dataset: 20 images. It shows how I draw boxes and check labels. It is not a production dataset and it is not large enough to train a model on its own.
+- The class distribution is uneven: of the 44 annotations, cup has 19, bottle 11, and book 5. A 20-image practice set like this is not a balanced training dataset.
 - The images come from a small set of scenes, so the classes do not cover many angles, lighting conditions, or backgrounds.
 - I annotated and checked the images myself. There was no second reviewer and no measured agreement or accuracy score.
 
