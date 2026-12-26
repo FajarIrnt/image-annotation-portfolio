@@ -72,7 +72,7 @@ Book, laptop, and phone boxed in Roboflow.
 
 ![Annotation example 2](screenshots/roboflow_annotation_example_2.png)
 
-Annotation example 2 in Roboflow, one box per object.
+Bottle boxed in Roboflow, one tight box around the water bottle.
 
 ![Annotation example 3](screenshots/roboflow_annotation_example_3.png)
 
@@ -97,19 +97,19 @@ Laptop, phone, and book with the Roboflow class panel open.
 
 ![Classes example 2](screenshots/roboflow_classes_examples_2.png)
 
-Classes screenshot 2 from Roboflow.
+Bottle class: a plastic water bottle with one tight bounding box.
 
 ![Classes example 3](screenshots/roboflow_classes_examples_3.png)
 
-Classes screenshot 3 from Roboflow.
+Book, Laptop, and Phone classes on a desk setup.
 
 ![Classes example 4](screenshots/roboflow_classes_examples_4.png)
 
-Classes screenshot 4 from Roboflow.
+Cup and Glasses classes on a cafe table.
 
 ![Classes example 5](screenshots/roboflow_classes_examples_5.png)
 
-Classes screenshot 5 from Roboflow.
+Bottle and Cup classes: three water bottles behind white cups.
 
 </details>
 
